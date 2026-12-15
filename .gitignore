@@ -5,3 +5,6 @@ venv/
 data/latest/*.json
 data/latest/*.txt
 !data/latest/.gitkeep
+!data/latest/last_success.json
+data/latest/last_success.local.json
+data/latest/.fetch.lock

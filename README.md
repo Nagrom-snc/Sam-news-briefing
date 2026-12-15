@@ -41,6 +41,31 @@ python3 fetcher/fetch_latest.py \
 
 A source that 403s, times out, or has no public feed is recorded under `failures` / `warnings` and the run continues. WeChat (`mp.weixin.qq.com`) has no public listing, so it is always reported as failed and skipped.
 
+### Daily automation
+
+There is no long-running app. Two automatic entrypoints call the same fetcher. `python3 fetcher/fetch_latest.py` is unchanged and still fetches on every run, including twice in one day.
+
+| When | What runs |
+| --- | --- |
+| 09:00 Europe/London | GitHub Actions [`.github/workflows/daily-fetch.yml`](.github/workflows/daily-fetch.yml) |
+| You open the briefing locally | `python3 fetcher/auto_fetch.py` |
+
+**Open the program** means that command. Opening the GitHub Pages site does not fetch.
+
+The clock is **Europe/London** (GMT in winter, BST in summer). The fetcher stores story timestamps in UTC, and the repo does not use another briefing timezone. Actions cron cannot express London time, so the workflow is queued at **08:00 UTC** (09:00 BST) and **09:00 UTC** (09:00 GMT). `fetcher/auto_fetch.py` continues only when London local time is in the 09:00–11:00 window, which is how a late runner still counts and how the extra UTC slot does not double-fetch. One successful automatic fetch per London calendar day is enough: a later open, or the other UTC slot, skips. A fetch already in progress is skipped too. A failed fetch (no stories) is not recorded, so a later open can retry. `--force` fetches again on purpose.
+
+The morning job commits `data/fetches/YYYY-MM-DD.json`, `data/fetches/YYYY-MM-DD_urls.txt`, and `data/latest/last_success.json`. On-open writes the usual gitignored `data/latest/latest.json` and `latest_urls.txt`, and records success in gitignored `data/latest/last_success.local.json`. Before that, it runs `git fetch origin main` (no merge and no push) and skips when that stamp, or the copy in your worktree, says today already succeeded. If the fetch cannot reach origin, it uses the stamps already on disk. A local open before 09:00 does not cancel the morning job: that success stays on your machine, and the Actions run still commits the day's intake.
+
+No API secrets. The fetcher only polls public feeds. The workflow uses the built-in `GITHUB_TOKEN`.
+
+To turn the schedule on, after this change is on `main`:
+
+1. Enable Actions for the repository if they are disabled (Actions tab).
+2. Settings → Actions → General → Workflow permissions → **Read and write**, so the job can commit the intake. Do not add a personal access token.
+3. The schedule runs only from the default branch. Confirm **Daily fetch** under Actions. **Run workflow** is a catch-up; tick **force** only when today's run already succeeded and you want another.
+
+GitHub sometimes starts a cron job late. A start at or after 11:00 London is skipped. Use **Run workflow** or `python3 fetcher/auto_fetch.py` for that day.
+
 ### How the sources were mapped
 
 Article URLs in `260917_list.txt` were grouped by publisher, then each publisher’s live feed or listing page was probed:

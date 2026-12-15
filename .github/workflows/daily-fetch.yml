@@ -1,0 +1,88 @@
+# 09:00 Europe/London. Actions cron is UTC and does not follow BST, so the
+# job is queued at both 08:00 UTC (09:00 BST) and 09:00 UTC (09:00 GMT).
+# fetcher/auto_fetch.py keeps a run only inside the London 09:00–11:00 window
+# and only if today's fetch has not already succeeded. GitHub may start a
+# queued job late; the window absorbs that. A start at or after 11:00 London
+# is skipped — run the workflow manually or `python3 fetcher/auto_fetch.py`.
+
+name: Daily fetch
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Fetch again even if today's Europe/London run already succeeded"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sam-news-daily-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    name: Fetch latest news
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Fast-forward to the remote branch
+        run: |
+          set -eu
+          git fetch origin "${GITHUB_REF_NAME}"
+          git switch -C "${GITHUB_REF_NAME}" "origin/${GITHUB_REF_NAME}"
+
+      - name: Fetch if due
+        id: fetch
+        env:
+          FETCH_FORCE: ${{ github.event.inputs.force == 'true' }}
+        run: |
+          set -eu
+          args=(fetcher/auto_fetch.py --trigger schedule)
+          if [ "$FETCH_FORCE" = "true" ]; then
+            args+=(--force)
+          fi
+          if ! line="$(python3 "${args[@]}")"; then
+            echo "Fetch failed: ${line:-no output}" >&2
+            exit 1
+          fi
+          echo "Fetch status: $line"
+          status="${line%% *}"
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          if [ "$status" = "ran" ]; then
+            echo "date=${line#ran }" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish intake on main
+        if: steps.fetch.outputs.status == 'ran' && github.ref == 'refs/heads/main'
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/fetches "data/latest/last_success.json"
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          git commit -m "Fetch latest news for ${{ steps.fetch.outputs.date }} (Europe/London)."
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          exit 1
