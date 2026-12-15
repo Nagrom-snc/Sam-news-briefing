@@ -1,0 +1,1146 @@
+{
+  "generated_at": "2026-12-15T18:28:23+00:00",
+  "keywords": [],
+  "match": "",
+  "search_queries": [],
+  "source_count": 13,
+  "ok_sources": [
+    "FT",
+    "SCMP",
+    "POLITICO",
+    "POLITICO_EU",
+    "CNBC",
+    "BLOOMBERG",
+    "RHG",
+    "GAZZETTA",
+    "SECRSS"
+  ],
+  "failed_sources": [
+    "CHINATALK",
+    "NETASKARI",
+    "MPY",
+    "WEIXIN"
+  ],
+  "story_count": 108,
+  "stories": [
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published": "2026-12-15T18:22:44+00:00",
+      "author": "",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Fed’s Williams Says More Tightening Needed to Curb Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+      "published": "2026-12-15T18:15:00+00:00",
+      "author": "Matthew Boesler",
+      "summary": "Federal Reserve Bank of New York President John Williams said the US central bank will need to raise interest rates further to rein in inflation that’s too high.",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "economics"
+    },
+    {
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "published": "2026-12-15T18:11:49+00:00",
+      "author": "",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "US ex-missionary who sexually abused boys in Haiti sentenced to 33 years in prison",
+      "url": "https://www.scmp.com/news/world/americas/article/3378222/us-ex-missionary-who-sexually-abused-boys-haiti-sentenced-33-years-prison",
+      "published": "2026-12-15T18:05:47+00:00",
+      "author": "Associated Press",
+      "summary": "A former missionary was sentenced on Tuesday morning to more than three decades in prison for sexually abusing boys in Haiti in what a prosecutor called a “horrifying” 15-year crime spree targeting vulnerable victims in the western hemisphere’s poorest country. Judge Donald C. Nugent handed down the 33-year sentence to Jeriah Mast, 45, of Millersburg, Ohio, at a federal courthouse in Cleveland. No",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "published": "2026-12-15T18:04:42+00:00",
+      "author": "",
+      "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+      "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+      "published": "2026-12-15T18:02:45+00:00",
+      "author": "",
+      "summary": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Soldier Says Maduro Ouster Trades Were Bets on His Own Life",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/soldier-says-maduro-ouster-trades-were-bets-on-his-own-life",
+      "published": "2026-12-15T18:01:16+00:00",
+      "author": "Bob Van Voris and Chris Dolmetsch",
+      "summary": "An Army special forces soldier on trial for using classified information to bet on the ouster of Nicolás Maduro said others were already making “morbid” wagers through prediction markets on military conflicts, so he decided to bet on his own life.",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/putin-tells-aides-he-ll-take-all-of-ukraine-s-donbas-by-june",
+      "published": "2026-12-15T17:57:16+00:00",
+      "author": "Bloomberg News",
+      "summary": "President Vladimir Putin has told advisers he’s confident that Russian forces will capture the rest of the Donbas region by June and at that point he’ll be ready to negotiate an end to the war in Ukraine.",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "politics"
+    },
+    {
+      "title": "AI Optimism Meets Job Cuts",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-optimism-meets-job-cuts-video",
+      "published": "2026-12-15T17:56:07+00:00",
+      "author": "",
+      "summary": "Americans may be feeling more optimistic about AI, but companies are also announcing AI-related job cuts and scaling back workforce training. Just Capital CEO Martin Whittaker joins Bloomberg Open Interest to explain what the research shows, why entry-level workers may feel the squeeze, and how transparency can help companies build trust. (Source: Bloomberg)",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "Sam Altman says federal AI safety plan should target model development",
+      "url": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
+      "published": "2026-12-15T17:54:04+00:00",
+      "author": "By Owen Dahlkamp",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman are pitching Congress and the Trump administration Tuesday on a plan to regulate artificial intelligence.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "technology"
+    },
+    {
+      "title": "Where Ares Sees Real Estate Opportunity",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/where-ares-sees-real-estate-opportunity-video",
+      "published": "2026-12-15T17:48:38+00:00",
+      "author": "",
+      "summary": "With $733 billion in commercial real estate mortgages maturing in 2027, refinancing risks and investment opportunities are coming sharply into focus. Julie Solomon, Partner and Head of Real Estate at Ares Management joined Bloomberg Open Interest to explain why property fundamentals matter. She also highlights opportunities across logistics, data centers and necessity-based retail. (Source: Bloomb",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "Inwit Top Investors Said to Combine Stakes, Weigh 2027 Buyout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/inwit-top-investors-said-to-combine-stakes-weigh-2027-buyout",
+      "published": "2026-12-15T17:44:40+00:00",
+      "author": "Daniele Lepido and Vinicy Chan",
+      "summary": "Inwit SpA’s biggest shareholders are set to combine their stakes in a new holding company to take joint control of Italy’s largest mobile-phone tower operator, ahead of potential buyout next year, according to people familiar with the matter.",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "technology"
+    },
+    {
+      "title": "Inside the Birkin Fund That Returned 24%",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/inside-the-birkin-fund-that-returned-24-video",
+      "published": "2026-12-15T17:40:28+00:00",
+      "author": "",
+      "summary": "A luxury resale fund focused on Hermès Birkin and Kelly bags says it returned nearly 24% in 15 months—while luxury stocks struggled. LUXUS Founder and CEO Dana Auslander joined Bloomberg Open Interest to explain the fund’s resale strategy, changing demand, and why the firm is considering expanding into jewelry. (Source: Bloomberg)",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "G20 or T20? Inside Trump’s logo-filled Miami summit",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3378221/g20-or-t20-inside-trumps-logo-filled-miami-summit",
+      "published": "2026-12-15T17:36:06+00:00",
+      "author": "Nayan Seth,Igor Patrick",
+      "summary": "At the Group of 20 summit in Miami, the Trump brand is unavoidable. It appears on the crested coffee cups, bags and water bottles sold in the press centre, and across the luxury golf resort hosting visiting heads of state. As leaders from the world’s largest economies gather at Trump National Doral Miami, the US president’s private club has become both a venue for global diplomacy and a showcase f",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Trump Downplays Expectations for Xi Dinner at G20",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
+      "published": "2026-12-15T17:32:34+00:00",
+      "author": "",
+      "summary": "President Trump said he and President Xi will discuss potential AI guardrails as he hosts the Chinese leader for a dinner Tuesday evening. White House officials have downplayed expectations for negotiations or breakthroughs coming out of it. (Source: Bloomberg)",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "Elon Musk Wants to Be Your Phone Carrier After Conquering Space",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-set-sights-on-wireless-market-video",
+      "published": "2026-12-15T17:30:22+00:00",
+      "author": "",
+      "summary": "Elon Musk has laid claim to the skies above us and the roads we drive on. His X platform lets millions of people share hot takes, and his Starlink broadband service provides the connectivity to do so. Now he’s coming for something much more personal: our cellphones. Bloomberg's Kelcee Griffis has more on the topic. (Source: Bloomberg)",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "Trump to Discuss AI Guardrails With China's Xi at G20 Summit",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video",
+      "published": "2026-12-15T17:27:38+00:00",
+      "author": "",
+      "summary": "President Donald Trump said he and Chinese President Xi Jinping will discuss potential “guardrails” on artificial intelligence during their meeting later at the G20 summit in Florida. “We’ll be talking to China, we’ll be talking to others about the guardrails or potential guardrails,” Trump said, while Xi sat next to him at a summit session Tuesday afternoon. (Source: Bloomberg)",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "politics"
+    },
+    {
+      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "published": "2026-12-15T17:26:04+00:00",
+      "author": "",
+      "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Berlin police clash with activists during eviction of historic squat",
+      "url": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc",
+      "published": "2026-12-15T17:25:55+00:00",
+      "author": "",
+      "summary": "Rigaer Strasse 94 has become a symbol of leftwing resistance to private real estate developers",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "Imperial Rejects Initial Bid From Altria, Japan Tobacco: FT",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
+      "published": "2026-12-15T17:24:13+00:00",
+      "author": "Eric Pfanner and Jennifer Creery",
+      "summary": "Imperial Brands Plc has rejected an initial takeover bid from rival cigarette companies Altria Group Inc. and Japan Tobacco Inc., the Financial Times reported, citing people familiar with the matter.",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "London Playbook PM: Orange disorder",
+      "url": "https://www.politico.eu/newsletter/london-playbook/london-playbook-pm-orange-disorder",
+      "published": "2026-12-15T17:19:19+00:00",
+      "author": "Emilio Casalicchio, Dan Bloom",
+      "summary": "Good afternoon. This is Emilio Casalicchio in London and Dan Bloom at the G20 in Miami. TUESDAY CHEAT SHEET — Andy Burnham is battling a double-headed diplomatic nightmare at the G20. — Embarrassing comments about Donald Trump from the U.K. ambassador to the U.S. leaked. — The Tories are still fanning the Russia flames about […]",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "newsletters"
+    },
+    {
+      "title": "BP CEO Wishes UK Government Would Be More Supportive Overseas",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bp-ceo-wishes-uk-government-would-be-more-supportive-overseas",
+      "published": "2026-12-15T17:18:07+00:00",
+      "author": "Mitchell Ferman",
+      "summary": "BP Plc Chief Executive Officer Meg O’Neill said that despite constructive conversations with the UK government, she’s looking for more support.",
+      "source_id": "BLOOMBERG",
+      "source_name": "Bloomberg",
+      "endpoint": "markets"
+    },
+    {
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7",
+      "published": "2026-12-15T17:11:47+00:00",
+      "author": "",
+      "summary": "US maker of Marlboro cigarettes and Japanese partner prepare to sweeten offer before December 24 deadline",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "home-international"
+    },
+    {
+      "title": "Burnham backs ambassador to US after ‘regrettable’ leak of Trump remarks",
+      "url": "https://www.politico.eu/article/uk-andy-burnham-backs-us-ambassador-regrettable-leak-donald-trump-remarks",
+      "published": "2026-12-15T17:02:34+00:00",
+      "author": "Dan Bloom, Esther Webber",
+      "summary": "The U.K. government has launched an inquiry into how Christian Turner's memo was made public.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
+      "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45",
+      "published": "2026-12-15T17:00:25+00:00",
+      "author": "",
+      "summary": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "published": "2026-12-15T16:54:45+00:00",
+      "author": "",
+      "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
+      "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d",
+      "published": "2026-12-15T16:54:25+00:00",
+      "author": "",
+      "summary": "CEO lays out plans for restoring investor confidence in UK oil major",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "home-international"
+    },
+    {
+      "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+      "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+      "published": "2026-12-15T16:53:22+00:00",
+      "author": "",
+      "summary": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+      "published": "2026-12-15T16:49:18+00:00",
+      "author": "",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "G20 : le fossé se creuse entre Trump et les Européens sur l’Ukraine",
+      "url": "https://www.politico.eu/podcast/playbook-paris-podcast/g20-le-fosse-se-creuse-entre-trump-et-les-europeens-sur-lukraine",
+      "published": "2026-12-15T16:48:55+00:00",
+      "author": "Anthony Lattier",
+      "summary": "En invitant Vladimir Poutine à s’exprimer au G20, Donald Trump a placé le président russe au centre des attentions même s’il n’est apparu qu’en visioconférence. Il a pu justifier la poursuite de l’invasion de l’Ukraine. Les dirigeants européens, dont Emmanuel Macron, lui ont répondu que seul Moscou pouvait mettre fin à la guerre tandis que […]",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Italian judge censured for using AI to help write rulings",
+      "url": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275",
+      "published": "2026-12-15T16:42:04+00:00",
+      "author": "",
+      "summary": "Decision comes amid growing international concern about the misuse of the technology in courtrooms",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "ai"
+    },
+    {
+      "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "published": "2026-12-15T16:17:11+00:00",
+      "author": "",
+      "summary": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+      "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "published": "2026-12-15T16:13:49+00:00",
+      "author": "",
+      "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Trump-sanctioned ICC pleads for banking lifeline",
+      "url": "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline",
+      "published": "2026-12-15T16:12:03+00:00",
+      "author": "Barbara Pianese",
+      "summary": "Time is running out for the International Criminal Court to find a safe haven from U.S. sanctions.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+      "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972",
+      "published": "2026-12-15T16:04:23+00:00",
+      "author": "",
+      "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "home-international"
+    },
+    {
+      "title": "Nvidia’s weak governance should act as a warning",
+      "url": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+      "published": "2026-12-15T16:00:03+00:00",
+      "author": "",
+      "summary": "If tech founders were sensible, they would give up controlling shares and urge regulators to protect companies from themselves",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "home-international"
+    },
+    {
+      "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+      "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+      "published": "2026-12-15T15:52:18+00:00",
+      "author": "",
+      "summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+      "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+      "published": "2026-12-15T15:45:20+00:00",
+      "author": "",
+      "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+      "source_id": "CNBC",
+      "source_name": "CNBC",
+      "endpoint": "top"
+    },
+    {
+      "title": "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
+      "url": "https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure",
+      "published": "2026-12-15T15:44:49+00:00",
+      "author": "Hans von der Burchard",
+      "summary": "The G20 summit resulted in a broad call on Moscow to finally agree to peace talks, the German chancellor said.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Poland’s veto wars",
+      "url": "https://www.politico.eu/newsletter/brussels-playbook-capitals/polands-veto-wars",
+      "published": "2026-12-15T15:40:37+00:00",
+      "author": "Bartosz Brzeziński",
+      "summary": "CZEŚĆ Z WARSZAWY, where the season of goodwill has yet to reach Poland’s political class. This is Bartosz Brzeziński. DOWN TO BUSINESS: In his first policy speech to Saxony-Anhalt’s state parliament this afternoon, newly elected far-right premier Ulrich Siegmund announced plans to create a “remigration” office to push migrants out of the state and bring […]",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "newsletters"
+    },
+    {
+      "title": "OpenAI’s Sam Altman and Greg Brockman make the rounds in Washington",
+      "url": "https://www.politico.com/live-updates/2026/12/15/congress/openai-sam-altman-greg-brockman-washington-01211465",
+      "published": "2026-12-15T15:16:50+00:00",
+      "author": "By Owen Dahlkamp",
+      "summary": "Their lobbying offensive is intended to urge lawmakers to take AI regulation more seriously.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "technology"
+    },
+    {
+      "title": "Draft G20 declaration drops US trade push resisted by China, Brazil, developing countries",
+      "url": "https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries",
+      "published": "2026-12-15T15:15:20+00:00",
+      "author": "Igor Patrick",
+      "summary": "A draft of the G20 leaders’ declaration circulated in Miami on Tuesday morning leaves out US-backed language loosening a core trade rule that China and Brazil had fought to remove, according to a copy obtained by the South China Morning Post. There is still no certainty that leaders will approve the eight-page text, as a final version is not expected until 3pm Miami time (4am on Wednesday in Hong ",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Hong Kong blood reserves fall to 4 days amid young donor slump, Red Cross warns",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378218/hong-kong-blood-reserves-fall-4-days-amid-young-donor-slump-red-cross-warns",
+      "published": "2026-12-15T15:13:01+00:00",
+      "author": "Eric Jiang",
+      "summary": "Hong Kong’s blood reserves have fallen to as little as four days’ worth, the Red Cross has warned, with a sharp drop in young donors and an ageing population compounding a shortfall worsened by recent weather swings. The shortfall has prompted local proposals to boost donations, while overseas examples have turned to creative hooks – including outreach to young drivers and Marvel movie fans – to e",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Russia and Ukraine undertake major prisoner swap in Belarus",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+      "published": "2026-12-15T15:07:14+00:00",
+      "author": "Associated Press",
+      "summary": "Russia and Ukraine exchanged at least 500 prisoners of war each on Tuesday, the defence ministry in Moscow said. Ukrainian authorities did not immediately confirm the swap, which was agreed at US-mediated talks in Abu Dhabi last month. The exchange, which is expected to be completed on Wednesday, is expected to be the biggest prisoner exchange of the nearly five-year-old war. The ministry said 500",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Trump throws rules – and press – out of G20 energy talks as Xi meeting looms",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+      "published": "2026-12-15T14:50:51+00:00",
+      "author": "SCMP Reporters",
+      "summary": "This live article is freely available to our registered users. Please log in or create an account. US President Donald Trump has broken with convention by asking reporters to leave the opening plenary session of the second and final day of the G20 summit in Miami, as world leaders prepare to discuss energy security. The session, devoted to “energy abundance”, is being broadcast instead, and comes ",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Xi Jinping joins Donald Trump at centre of G20 family photos, with allies further back",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378207/xi-jinping-joins-donald-trump-centre-g20-family-photos-allies-further-back",
+      "published": "2026-12-15T14:30:06+00:00",
+      "author": "Albee Zhang",
+      "summary": "At the Group of 20 summit in Miami, world leaders have gathered for group photos, a tradition to project unity. Organisers often spend hours agonising over each person’s position in the G20 pictures to avoid any diplomatic slights. In both the family photos taken in Miami on Monday, US President Donald Trump, as host of this year’s gathering, appeared in the middle of the front row. And in each, C",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+      "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71",
+      "published": "2026-12-15T14:26:08+00:00",
+      "author": "",
+      "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "Fellowship of the Right: Meloni and Le Pen’s parties plan Tolkien event in Brussels",
+      "url": "https://www.politico.eu/article/lord-of-the-rings-right-wing-meloni-le-pen-tolkien-event",
+      "published": "2026-12-15T14:24:07+00:00",
+      "author": "Giorgio Leali, Marion Solletty",
+      "summary": "One ring to bring them all — and in Belgium bind them.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots",
+      "url": "https://www.politico.eu/article/eu-parlament-stimmt-fuer-bedingte-lockerung-des-verbrenner-verbots",
+      "published": "2026-12-15T14:04:37+00:00",
+      "author": "Jordyn Dahl",
+      "summary": "Mit dieser Entscheidung festigt das Parlament seine Verhandlungsposition zum Automobilpaket.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "UK government scraps low-emissions hydrogen target",
+      "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da",
+      "published": "2026-12-15T14:01:14+00:00",
+      "author": "",
+      "summary": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence",
+      "url": "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence",
+      "published": "2026-12-15T14:00:37+00:00",
+      "author": "Thibault Krause",
+      "summary": "The EU's top diplomat is the first senior foreign official to visit Israel since Gadi Eisenkot's government took office.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Why Trump’s special relationship with Xi is fuelling middle powers’ G2 concerns",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378210/why-trumps-special-relationship-xi-fuelling-middle-powers-g2-concerns",
+      "published": "2026-12-15T14:00:08+00:00",
+      "author": "Fan Chen,Orange Wang",
+      "summary": "The special treatment Chinese leader Xi Jinping has received at the G20 summit in Miami has fuelled speculation that the bloc is effectively turning into a “G2” or “G2-plus” with the world’s two largest economies calling the shots. Chinese observers, however, have dismissed this interpretation, pointing to Beijing’s long-standing rejection of the G2 concept and arguing that Washington’s actions co",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Putin steals Trump’s thunder in Miami",
+      "url": "https://www.ft.com/content/b72c579c-a827-40da-ba04-028646159bb4",
+      "published": "2026-12-15T14:00:03+00:00",
+      "author": "",
+      "summary": "Also in today’s newsletter: a Trump merger success and the winning streak for US banks fades",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "Thames Water falls behind on critical infrastructure upgrades",
+      "url": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e",
+      "published": "2026-12-15T13:41:02+00:00",
+      "author": "",
+      "summary": "Water regulator Ofwat says embattled utility is tackling a significant backlog of work",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "Punting on a Santa rally?",
+      "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+      "published": "2026-12-15T13:39:08+00:00",
+      "author": "",
+      "summary": "All I want for Christmas is equities",
+      "source_id": "FT",
+      "source_name": "Financial Times",
+      "endpoint": "world"
+    },
+    {
+      "title": "Hong Kong marine policeman gets 6 months in jail for repeated assaults on helper",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378209/hong-kong-marine-policeman-gets-6-months-jail-repeated-assaults-helper",
+      "published": "2026-12-15T13:30:10+00:00",
+      "author": "Fiona Chow",
+      "summary": "A Hong Kong court has sentenced a marine policeman to six months in prison on 12 assault charges for repeatedly attacking his family’s domestic helper, who secretly filmed the violence and escaped to seek help from a cleaner. Lai Hok-ning, 44, was sentenced on Tuesday at Kwun Tong Court after admitting to repeatedly hitting the Filipino helper at their family home in Wong Tai Sin’s disciplined ser",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "EU Parliament agrees to water down combustion engine ban",
+      "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban",
+      "published": "2026-12-15T13:15:09+00:00",
+      "author": "Jordyn Dahl",
+      "summary": "The passage solidifies Parliament's negotiating position on the European Commission's Automotive Package.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Far-right premier plans to deport migrants out of German state",
+      "url": "https://www.politico.eu/article/afd-ulrich-siegmund-saxony-anhalt-migrants-germany",
+      "published": "2026-12-15T13:10:35+00:00",
+      "author": "Thibault Krause",
+      "summary": "Ulrich Siegmund also announced a ban on gender-inclusive language in the administration.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Hong Kong to ring in 2027 with dancing robots, record fireworks countdown",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378206/hong-kong-ring-2027-dancing-robots-record-fireworks-countdown",
+      "published": "2026-12-15T13:06:13+00:00",
+      "author": "Jim Au Yeung",
+      "summary": "Hong Kong will usher in 2027 with a debut countdown performance by dancing robots and its longest fireworks display yet: a 15-minute show over Victoria Harbour. At midnight on December 31, more than 50,000 fireworks will launch from 23 vessels along the harbour, featuring Hong Kong-style motifs including blooming bauhinia flowers, fanning peacocks and butterflies to represent the city’s embrace of",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+      "published": "2026-12-15T13:00:10+00:00",
+      "author": "Iris Deng,Ben Jiang",
+      "summary": "A Chinese doctoral student’s claim to have “completely solved” the problem of how to develop an alternative AI architecture has sparked worldwide excitement and scepticism – and even drawn a response from the framework’s creator, Turing Award winner Yann LeCun. Sun Junhan, a research student at Zhejiang University, claims to have made a breakthrough in developing an alternative to today’s large la",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "news"
+    },
+    {
+      "title": "Trump’s oil-for-fuels swap with China would be a win-win, analysts say",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say",
+      "published": "2026-12-15T13:00:07+00:00",
+      "author": "Emma Ma",
+      "summary": "From a symbolic agreement at Shenzhen’s recent Apec summit to a refining proposal at the G20 summit in Miami on Monday, oil has emerged as a new potential diplomatic bridge between Chinese and US leaders. An emerging plan to swap crude oil from the US for refined fuels from China would be a win-win for the world’s two top powers given their complementary industrial strengths, analysts said. US Pre",
+      "source_id": "SCMP",
+      "source_name": "South China Morning Post",
+      "endpoint": "business"
+    },
+    {
+      "title": "Bank of England has no specific plans for an AI bubble pop",
+      "url": "https://www.politico.eu/article/uk-bank-of-england-no-specific-plans-ai-bubble-pop",
+      "published": "2026-12-15T12:31:23+00:00",
+      "author": "Elliot Gulliver-Needham",
+      "summary": "It's a departure from previous practice around risks to financial stability.",
+      "source_id": "POLITICO_EU",
+      "source_name": "POLITICO Europe",
+      "endpoint": "latest"
+    },
+    {
+      "title": "Diplomacy by day, glitz by night",
+      "url": "https://www.politico.com/video/2026/12/15/diplomacy-by-day-glitz-by-night-2254342",
+      "published": "2026-12-15T10:45:00+00:00",
+      "author": "",
+      "summary": "Diplomacy by day, glitz by night lead image",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "微软IIS漏洞引发AI攻击“狂欢”，美国近百个政府机构受影响",
+      "url": "https://www.secrss.com/articles/96604",
+      "published": "2026-12-15T10:28:23+00:00",
+      "author": "安全内参",
+      "summary": "微软IIS ASP.NET Framework严重漏洞（CVE-2026-142748）引发网络犯罪团体的AI攻击“狂欢”，仅美国政府方面就有近百个机构遭受攻击，政务、航天、能用、专利商标等部门均受到...",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "Poll: Americans want a 2028 nominee they agree with — rather than someone they think can win",
+      "url": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221",
+      "published": "2026-12-15T10:00:00+00:00",
+      "author": "By Anna Wiederkehr and Erin Doherty",
+      "summary": "That raises fresh questions about just how much the “electability” debate will shape the presidential race.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "Josh Hawley is praying about America. And maybe his political future.",
+      "url": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892",
+      "published": "2026-12-15T10:00:00+00:00",
+      "author": "By Samuel Benson",
+      "summary": "The Missouri senator will host a fasting and prayer service in Washington as he weighs a White House bid.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "Linux Kernel本地权限提升漏洞(CVE-2026-143204)安全风险通告",
+      "url": "https://www.secrss.com/articles/96603",
+      "published": "2026-12-15T09:28:23+00:00",
+      "author": "奇安信 CERT",
+      "summary": "成功利用后，本地普通用户可获得 root 权限，读取 /etc/shadow、修改系统配置、加载内核模块或进一步持久化；对多用户主机、容器宿主、云桌面和共享开发机危害较大。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "微软IIS漏洞遭闪电式武器化利用，从补丁发布到全网沦陷仅间隔数小时",
+      "url": "https://www.secrss.com/articles/96593",
+      "published": "2026-12-15T05:28:23+00:00",
+      "author": "白泽安全实验室",
+      "summary": "研究人员在最初48小时内即追踪到至少八个相互独立的后渗透攻击集群，包括挖矿程序投放、僵尸网络客户端部署与密钥窃取等多元牟利行为。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "清北综合研究：AI进入物理世界三大致命链路",
+      "url": "https://www.secrss.com/articles/96594",
+      "published": "2026-12-15T05:28:23+00:00",
+      "author": "新智元",
+      "summary": "首次系统搭建出具身智能的跨层安全架构，为AI从「数字」走向「物理」筑牢安全底座。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "Top E&C lawmakers reject calls for AI select committee",
+      "url": "https://www.politico.com/live-updates/2026/12/14/congress/top-e-c-lawmakers-reject-calls-for-ai-select-committee-01211334",
+      "published": "2026-12-15T03:11:03+00:00",
+      "author": "By Owen Dahlkamp",
+      "summary": "Reps. Frank Pallone (D-N.J.) and Brett Guthrie (R-Ky.) promised to work to pass AI legislation next year.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "technology"
+    },
+    {
+      "title": "AI赋能通信软件开发：从效率变革到可信验证",
+      "url": "https://www.secrss.com/articles/96579",
+      "published": "2026-12-15T01:28:23+00:00",
+      "author": "中移智库",
+      "summary": "本文梳理这场研发变革及其伴生的多重风险，提出以“可信验证层”为核心的应对思路。运营商与设备商若能抢先将验证能力沉淀为长期核心优势，将在AI原生网络的赛道竞争中占据主...",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "AI相关通报密集落地，个人信息保护的罚点为何从“收集”转向“使用”",
+      "url": "https://www.secrss.com/articles/96586",
+      "published": "2026-12-15T01:28:23+00:00",
+      "author": "CCIA数据安全工作委员会",
+      "summary": "被处罚、被判赔的行为，多数既不涉及攻击，也不以泄露为前提。非法收集、非法使用、非法合成，到这一步，责任就已经落地。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "Jensen Huang pulls out of Trump’s G20 gathering",
+      "url": "https://www.politico.com/news/2026/12/14/jensen-huang-pulled-out-of-trumps-g20-gathering-at-the-last-minute-01210064",
+      "published": "2026-12-14T21:09:12+00:00",
+      "author": "By Dasha Burns, Sophia Cai and Cheyenne Haslett",
+      "summary": "Huang is back in California focused on his work as of Monday morning, after a bruising public Senate hearing last week.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "technology"
+    },
+    {
+      "title": "The world stops waiting for a US-China AI deal",
+      "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
+      "published": "2026-12-14T11:00:00+00:00",
+      "author": "By Brendan Bordelon, Cheyenne Haslett, Dan Bloom, Clea Caulcutt, Mickey Djuric and Daniella Cheslow",
+      "summary": "With no agreement expected between Washington and Beijing, the G20’s \"middle powers\" are meeting with top AI executives in Florida and looking to the U.K. for leadership.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "technology"
+    },
+    {
+      "title": "Trump takes the G20 stage",
+      "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
+      "published": "2026-12-14T10:45:00+00:00",
+      "author": "",
+      "summary": "Trump takes the G20 stage lead image",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer.",
+      "url": "https://www.politico.com/news/2026/12/14/progressive-democrats-2028-presidential-primary-01208305",
+      "published": "2026-12-14T10:45:00+00:00",
+      "author": "By Lisa Kashinsky, Meredith Lee Hill, Shia Kapos and Aaron Pellish",
+      "summary": "Several Democrats are making plays for Rep. Alexandria Ocasio-Cortez’s base now that she’s blown open the left lane of the 2028 presidential primary.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "美国一家公司牵出以色列背景监控厂商背后的全球漏洞供应链",
+      "url": "https://www.secrss.com/articles/96585",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "黑鸟",
+      "summary": "报告指认美国网络安全公司Kryptos Logic是以色列背景监控厂商Intellexa的关键zero-day供应商，供货至少覆盖2021至2024年。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "《智能体系统网络安全等级保护定级指引》公开征求意见",
+      "url": "https://www.secrss.com/articles/96570",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "上海市信息网络安全管理协会",
+      "summary": "智能体系统怎么定级？",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "人工智能训练语料安全的风险逻辑与治理重点",
+      "url": "https://www.secrss.com/articles/96569",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "中国信息安全",
+      "summary": "语料安全既关系模型的可靠性，也考验既有数据权利和安全规则能在多大程度上适应人工智能的训练方式。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "知名连锁超市遭网络攻击，数天损失近8亿元",
+      "url": "https://www.secrss.com/articles/96568",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "安全内参",
+      "summary": "澳大利亚最大连锁超市Woolworths一周前遭受网络攻击，发生数据泄露并暂停在线购物服务，至今仍未恢复，不仅自身损失了近8亿元，还导致澳大利亚食品供应链受扰乱。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "美战争部将开展电子战杀伤链分析，识别电磁频谱作战能力短板",
+      "url": "https://www.secrss.com/articles/96563",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "国防科技要闻",
+      "summary": "系统梳理美军电子战杀伤链，识别现有装备和作战能力短板，为未来电子战力量建设及装备采购提供依据。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "工行一省级分行收数据安全“双罚”罚单，个金业务部人员被罚",
+      "url": "https://www.secrss.com/articles/96566",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "银行科技研究社",
+      "summary": "工商银行山东省分行被警告、通报批评，被没收违法所得937.58元，并被罚款488.05万元。",
+      "source_id": "SECRSS",
+      "source_name": "安全内参 (Secrss)",
+      "endpoint": "articles"
+    },
+    {
+      "title": "DNC picks Philadelphia for 2028 convention",
+      "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
+      "published": "2026-12-13T22:38:31+00:00",
+      "author": "By Lisa Kashinsky",
+      "summary": "Democrats selected a critical general-election battleground for their presidential convention.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "Inside Democrats’ race to go viral in 2028",
+      "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
+      "published": "2026-12-13T12:00:00+00:00",
+      "author": "By Erin Doherty",
+      "summary": "Democratic presidential hopefuls are beefing up their digital operations and courting talent, introducing a new front in the shadow presidential primary.",
+      "source_id": "POLITICO",
+      "source_name": "POLITICO",
+      "endpoint": "politics"
+    },
+    {
+      "title": "Service Desk Book Club: Week 5, learn and iterate + final call next week!",
+      "url": "https://www.gazzetta.xyz/book-club-week-5",
+      "published": "2026-12-11T08:11:24+00:00",
+      "author": "Madison Karas",
+      "summary": "Our last call is Tuesday, Dec. 15, in a surprise location. Plus three numbers, and what success looks like.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Service Desk Book Club: Week 4, try something small",
+      "url": "https://www.gazzetta.xyz/book-club-week-4",
+      "published": "2026-12-04T13:51:43+00:00",
+      "author": "Madison Karas",
+      "summary": "The smallest thing that could help, and a guess written to be proven wrong.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Eight words journalists can borrow from service design to serve communities better",
+      "url": "https://www.gazzetta.xyz/eight-words-journalists-can-borrow-from-service-design-to-serve-communities-better",
+      "published": "2026-12-01T19:17:57+00:00",
+      "author": "Madison Karas",
+      "summary": "Narrow newsroom vocabulary keeps us focused on what we publish, service design shifts our attention to what people value",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Service Desk Book Club: Catch up to Week 3 in 3 minutes",
+      "url": "https://www.gazzetta.xyz/service-desk-book-club-catch-up-to-week-3-in-3-minutes",
+      "published": "2026-12-01T12:00:00+00:00",
+      "author": "Patrick Boehler",
+      "summary": "We resume today at 9am Pacific, 12pm Eastern (5pm London).",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Re:filtered #35: A short one. Three traps.",
+      "url": "https://www.gazzetta.xyz/35-traps",
+      "published": "2026-11-30T06:39:10+00:00",
+      "author": "Patrick Boehler",
+      "summary": "Lessons on media funding from a country that voted out its public broadcaster.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Work with us: Researcher, internet access in Russia (hired)",
+      "url": "https://www.gazzetta.xyz/russia-researcher",
+      "published": "2026-11-29T13:44:33+00:00",
+      "author": "Patrick Boehler",
+      "summary": "Update: this position has been filled.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Service Desk Book Club: Full reading, Week 3 starts Monday",
+      "url": "https://www.gazzetta.xyz/book-club-week-3b",
+      "published": "2026-11-27T10:00:00+00:00",
+      "author": "Madison Karas",
+      "summary": "Back from the break: the full workbook, readings for Week 3, where we stop guessing who our audience is.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Re:noted #7: Get close enough to find where you didn't know you could help",
+      "url": "https://www.gazzetta.xyz/renoted-value",
+      "published": "2026-11-26T09:48:07+00:00",
+      "author": "Madison Karas",
+      "summary": "Four practitioners in Athens, Bern, Jakarta and Chicago on what they learned by listening to the people they work for.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Service Desk Book Club: a week off, then Week 3",
+      "url": "https://www.gazzetta.xyz/book-club-week-3",
+      "published": "2026-11-20T11:59:04+00:00",
+      "author": "Madison Karas",
+      "summary": "No session next week. We’re back on Dec. 1 with Week 3, on getting to know one person you serve.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Love, hate, and awe for machines that talk?",
+      "url": "https://www.gazzetta.xyz/love-hate-and-awe-for-machines-that-talk",
+      "published": "2026-11-18T21:28:19+00:00",
+      "author": "G. Azzetta",
+      "summary": "What research on dating profiles, accents and stereotypes says about how people react to AI.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Service Desk Book Club: Week 2, your own work",
+      "url": "https://www.gazzetta.xyz/book-club-week-2",
+      "published": "2026-11-13T11:38:29+00:00",
+      "author": "Madison Karas",
+      "summary": "Let's try to articulate value in four lines, and write a promise that you could say out loud and test.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "Re:noted #6: Say what readers can do because of you. Then count it.",
+      "url": "https://www.gazzetta.xyz/renoted-6-outcomes",
+      "published": "2026-11-09T14:54:26+00:00",
+      "author": "Madison Karas",
+      "summary": "Last call for our book club, which starts tomorrow. Plus, five steps to measuring whether your journalism is useful.",
+      "source_id": "GAZZETTA",
+      "source_name": "Gazzetta",
+      "endpoint": "rss"
+    },
+    {
+      "title": "The Plan For The US Power Grid",
+      "url": "https://rhg.com/news/the-plan-for-the-us-power-grid",
+      "published": "2026-05-06T21:59:59+00:00",
+      "author": "Maggie Young",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "The Outdated Economics Driving Trump’s Car Standards Rollback",
+      "url": "https://rhg.com/news/the-outdated-economics-driving-trumps-car-standards-rollback",
+      "published": "2026-02-21T01:28:55+00:00",
+      "author": "Maggie Young",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Why America’s Climate Emissions Surged in 2025",
+      "url": "https://rhg.com/news/why-americas-climate-emissions-surged-in-2025",
+      "published": "2026-01-21T20:29:05+00:00",
+      "author": "Maggie Young",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "As Europe Dithers, the Cost of Derisking from China Rises",
+      "url": "https://rhg.com/news/as-europe-dithers-the-cost-of-derisking-from-china-rises",
+      "published": "2025-12-02T17:21:59+00:00",
+      "author": "Ian Hutchinson",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Rhodium Group joins launch of New Energy Industrial Strategy Center",
+      "url": "https://rhg.com/news/rhodium-group-joins-launch-of-new-energy-industrial-strategy-center",
+      "published": "2025-10-16T18:10:58+00:00",
+      "author": "Maggie Young",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "The Transition Acceleration Framework: A New Approach for Private Markets",
+      "url": "https://rhg.com/news/the-transition-acceleration-framework-a-new-approach-for-private-markets",
+      "published": "2025-09-04T18:07:24+00:00",
+      "author": "Ian Hutchinson",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Oliver Melton Joins Rhodium Group’s China Practice",
+      "url": "https://rhg.com/news/oliver-melton-joins-rhodium-groups-china-practice",
+      "published": "2025-08-04T17:00:23+00:00",
+      "author": "Ian Hutchinson",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Trump Has A Bold Vision for Artificial Intelligence. Tariffs Could Wreck It.",
+      "url": "https://rhg.com/news/trump-has-a-bold-vision-for-artificial-intelligence-tariffs-could-wreck-it",
+      "published": "2025-05-13T20:41:04+00:00",
+      "author": "Ian Hutchinson",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Rick Waters Joins Rhodium Group as Senior Advisor",
+      "url": "https://rhg.com/news/rick-waters-joins-rhodium-group-as-senior-advisor",
+      "published": "2025-05-01T13:00:10+00:00",
+      "author": "Ian Hutchinson",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Rhodium Group promotes Agatha Kratz and Michael Delgado to partners",
+      "url": "https://rhg.com/news/rhodium-group-promotes-agatha-kratz-and-michael-delgado-to-partners",
+      "published": "2025-02-25T02:52:08+00:00",
+      "author": "Maggie Young",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "news-feed"
+    },
+    {
+      "title": "Clean Investment Monitor: Q3 2026 Global Update",
+      "url": "https://rhg.com/research/clean-investment-monitor-q3-2026-global-update",
+      "published": "",
+      "author": "",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "homepage-research"
+    },
+    {
+      "title": "Growing Global Demand for Sustainable Aviation Fuels",
+      "url": "https://rhg.com/research/growing-global-demand-for-sustainable-aviation-fuels",
+      "published": "",
+      "author": "",
+      "summary": "",
+      "source_id": "RHG",
+      "source_name": "Rhodium Group",
+      "endpoint": "homepage-research"
+    }
+  ],
+  "failures": [
+    {
+      "source_id": "CHINATALK",
+      "errors": [
+        {
+          "url": "https://chinatalk.substack.com/feed",
+          "error": "HTTP 403 Forbidden"
+        }
+      ]
+    },
+    {
+      "source_id": "NETASKARI",
+      "errors": [
+        {
+          "url": "https://netaskari.substack.com/feed",
+          "error": "HTTP 403 Forbidden"
+        }
+      ]
+    },
+    {
+      "source_id": "MPY",
+      "errors": [
+        {
+          "url": "https://markparkeryoung.substack.com/feed",
+          "error": "HTTP 403 Forbidden"
+        }
+      ]
+    },
+    {
+      "source_id": "WEIXIN",
+      "errors": [
+        {
+          "url": "https://mp.weixin.qq.com",
+          "error": "No public RSS or article listing. Individual posts are only reachable from a share URL."
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

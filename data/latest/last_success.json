@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "timezone": "Europe/London",
+  "date": "2026-12-15",
+  "finished_at": "2026-12-15T18:28:12+00:00",
+  "finished_at_london": "2026-12-15T18:28:12+00:00",
+  "trigger": "schedule",
+  "story_count": 108,
+  "json_out": "data/fetches/2026-12-15.json",
+  "list_out": "data/fetches/2026-12-15_urls.txt"
+}
