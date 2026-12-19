@@ -9,6 +9,7 @@ Public archive of daily briefings: curated summaries of China- and AI-related ne
 
 ## Index
 
+- [2026-12-18 (Fri)]({{ '/briefings/2026-12-18/' | relative_url }})
 - [2026-12-17 (Thu)]({{ '/briefings/2026-12-17/' | relative_url }})
 - [2026-12-15 (Tue)]({{ '/briefings/2026-12-15/' | relative_url }})
 - [2026-12-14 (Mon)]({{ '/briefings/2026-12-14/' | relative_url }})
